@@ -5,20 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 162.159.153.4
-  port: 443
+  server: 153.76.190.31
+  port: 2083
   udp: true
   type: vless
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  uuid: d65fb384-5029-4edf-bdc7-0f5960600e3d
   tls: true
-  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  servername: speedtestmark.com
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
+    path: /vless-ws
 proxy-groups:
 - name: PROXIES
   type: select
