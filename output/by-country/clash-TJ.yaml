@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇯 TJ 02 - xiaohe
-  server: leviko-tj8457.shopingggg.ir
+  server: 186.241.190.7
   port: 52014
   udp: true
   type: vless
