@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 葡萄牙 (Portugal) 01 - xiaohe
-  server: 185.231.233.146
+  server: 185.222.203.9
   port: 19999
   udp: true
   type: ss
@@ -36,7 +36,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇵🇹 葡萄牙 (Portugal) 04 - xiaohe
-  server: 185.222.203.9
+  server: 185.231.233.146
   port: 19999
   udp: true
   type: ss
