@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe",
-      "server": "157.90.163.56",
+      "tag": "🇦🇪 阿联酋 (UAE) 01 - xiaohe",
+      "server": "95.174.68.18",
       "server_port": 443,
-      "uuid": "fc66f21f-419c-41ff-8753-2c4c96a29dfd",
+      "uuid": "495b36e0-5743-4223-bf64-c910c5d41a45",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nam.node-37.ir",
-        "insecure": false,
+        "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "nam.node-37.ir"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs",
+          "short_id": "c074ddac9d44e25d"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe"
+        "🇦🇪 阿联酋 (UAE) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe"
+        "🇦🇪 阿联酋 (UAE) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
